@@ -16,7 +16,7 @@ against upstream strongSwan — nothing else is modified.
 
 This repo only builds the two patched strongSwan packages. It does **not**
 include the NetworkManager integration (D-Bus service, GUI editor, install
-script) — that lives in a separate repo, `fortivpn-nm` (private).
+script) — that lives in a separate repo, `fortivpn-nm`.
 
 ## Usage
 
