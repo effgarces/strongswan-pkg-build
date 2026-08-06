@@ -40,9 +40,13 @@ the 6 patches below in order, builds with
 `fakeroot debian/rules binary-arch`, and copies the two packages you need
 into `output-dir`.
 
-Verified end-to-end on a clean Ubuntu 26.04 install (from zero build tools
-and `deb-src` disabled, to installed and running patched `strongswan-swanctl`
-with `eap-gtc`/`eap-mschapv2` loaded).
+Verified end-to-end on a clean install (from zero build tools and `deb-src`
+disabled, to installed and running patched `strongswan-swanctl` with
+`eap-gtc`/`eap-mschapv2` loaded):
+
+- Ubuntu 26.04 LTS "Resolute Raccoon" (`VERSION_ID=26.04`, codename `resolute`)
+- Kernel `7.0.0-14-generic`
+- strongSwan source package `6.0.4-1ubuntu3.1`
 
 ## Patches (applied in this order)
 
